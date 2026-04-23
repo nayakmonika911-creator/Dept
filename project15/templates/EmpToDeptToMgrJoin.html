@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <center>
+        <h1>EmpToDeptToMgrJoin</h1>
+        <table border="3px">
+            <tr>
+                <th>empno</th>
+                <th>ename</th>
+                <th>sal</th>
+                
+                <th>deptno</th>
+                <th>dname</th>
+                <th>dloc</th>
+
+                <th>mgrename</th>
+                <th>mgrempno</th>
+                <th>mgrsal</th>
+                
+            </tr>
+
+        {% for EDMO in QLSEDMO %}
+            
+            <tr>
+                <td>{{EDMO.empno}}</td>
+                <td>{{EDMO.ename}}</td>
+                <td>{{EDMO.sal}}</td>
+
+                <td>{{EDMO.deptno.deptno}}</td>
+                <td>{{EDMO.deptno.dname}}</td>
+                <td>{{EDMO.deptno.dloc}}</td>
+                
+
+                <td>{{EDMO.mgr.ename}}</td>
+                <td>{{EDMO.mgr.empno}}</td>
+                <td>{{EDMO.mgr.sal}}</td>
+                
+            </tr>
+        {% endfor %}
+        </table>
+    </center>
+
+</body>
+</html>
+</body>
+</html>
